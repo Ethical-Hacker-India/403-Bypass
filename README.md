@@ -8,7 +8,7 @@ Cross-platform CLI support for **Windows, Linux, and macOS**, with a web interfa
 
 <p align="center">
 
-  **Developed by [Ethical Hacker India](https://github.com/Ethical-Hacker-India)**
+  **Developed by [Ethical Hacker ](https://github.com/Ethical-Hacker-India)**
 
 </p>
 
