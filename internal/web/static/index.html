@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>403 Bypass</title>
+<style>
+  body { font-family: -apple-system, sans-serif; margin: 2rem; background: #0d1117; color: #e6edf3; }
+  input { width: 70%; padding: .6rem; border-radius: 6px; border: 1px solid #30363d; background: #161b22; color: #e6edf3; }
+  button { padding: .6rem 1.2rem; border-radius: 6px; border: 0; background: #238636; color: #fff; }
+  pre { margin-top: 1.5rem; background: #161b22; padding: 1rem; border-radius: 8px; overflow-x: auto; }
+</style>
+</head>
+<body>
+<h1>403 Bypass</h1>
+<input id="url" placeholder="https://target.example/path">
+<button onclick="scan()">Scan</button>
+<pre id="out"></pre>
+<script>
+async function scan() {
+  const url = document.getElementById('url').value;
+  const out = document.getElementById('out');
+  out.textContent = 'Scanning...';
+  const res = await fetch('/api/scan?url=' + encodeURIComponent(url));
+  out.textContent = JSON.stringify(await res.json(), null, 2);
+}
+</script>
+</body>
+</html>
